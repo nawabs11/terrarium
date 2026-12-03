@@ -1,106 +1,106 @@
 # terrarium — top-ssh-commands.txt
 # Most-run SSH commands (generic only — nothing identifying the honeypot internals). Columns: runs command.
-# updated: 2026-12-02 (daily)
+# updated: 2026-12-03 (daily)
 # source: https://github.com/nawabs11/terrarium
 # entries: 100
 #
-237872   uname -s -v -n -r -m
-230869   uname -m | awk '{printf $1}'
-220966   uptime | grep -ohe 'up .*' | sed 's/,//g' | awk '{ print $2" "$3 }'
-219908   nproc
-214321   lspci | egrep VGA && lspci | grep 3D
-205740   lscpu | egrep "Model name:" | cut -d ' ' -f 14-
-201462   curl ipinfo.io/org
-199974   nvidia-smi -q | grep "Product Name" | awk '{print $4, $5, $6, $7, $8, $9, $10, $11}' | wc -l | head -c 1
-195984   nvidia-smi -q | grep "Product Name"
-188555   lspci | egrep VGA | grep Radeon | wc -l | head -c 1
-188247   uname -n | awk '{printf $1}'
-184141   uname -r | awk '{printf $1}'
-51125    whoami
-50465    pwd
-29678    uname -a
-29595    hostname
-29308    ps aux | head -10
-29258    netstat -tulpn | head -10
-29251    ls -la /
-29219    history | tail -5
-29102    ssh -V
-29028    uptime
-28831    mount | head -5
-28584    env | head -10
-25121    netstat -tulpn 2>/dev/null | grep LISTEN | head -20
-24659    ls -la /etc/network/interfaces /etc/sysconfig/network-scripts/ /etc/netplan/ 2>/dev/null | head -5
-24235    ip addr show 2>/dev/null | grep -E '^[0-9]+:' | head -5
-23840    ip route show 2>/dev/null | head -3
-22997    cat /etc/passwd 2>/dev/null | head -1
-22601    cat /etc/shadow 2>/dev/null | head -1
-22202    cat /proc/version 2>/dev/null | head -1
-21922    id
-20636    cat /proc/cpuinfo | grep 'model name' | head -1
-20304    uname -r
-19950    which apt
-19612    which yum
-19244    which pacman
-18870    which zypper
-18538    systemctl list-units --type=service --state=running 2>/dev/null | head -10
-18276    ping -c 1 8.8.8.8 2>/dev/null | grep '1 packets transmitted'
-17955    time dd if=/dev/zero of=/tmp/test bs=1M count=10 2>&1
-17681    rm -f /tmp/test
-17381    ss -tuln 2>/dev/null | wc -l
-16641    echo xsec
+241916   uname -s -v -n -r -m
+234741   uname -m | awk '{printf $1}'
+224546   uptime | grep -ohe 'up .*' | sed 's/,//g' | awk '{ print $2" "$3 }'
+223559   nproc
+217847   lspci | egrep VGA && lspci | grep 3D
+208977   lscpu | egrep "Model name:" | cut -d ' ' -f 14-
+204606   curl ipinfo.io/org
+203161   nvidia-smi -q | grep "Product Name" | awk '{print $4, $5, $6, $7, $8, $9, $10, $11}' | wc -l | head -c 1
+199088   nvidia-smi -q | grep "Product Name"
+191434   lspci | egrep VGA | grep Radeon | wc -l | head -c 1
+191209   uname -n | awk '{printf $1}'
+187010   uname -r | awk '{printf $1}'
+51301    whoami
+50631    pwd
+29785    uname -a
+29695    hostname
+29406    ps aux | head -10
+29357    netstat -tulpn | head -10
+29348    ls -la /
+29320    history | tail -5
+29202    ssh -V
+29125    uptime
+28927    mount | head -5
+28682    env | head -10
+25205    netstat -tulpn 2>/dev/null | grep LISTEN | head -20
+24741    ls -la /etc/network/interfaces /etc/sysconfig/network-scripts/ /etc/netplan/ 2>/dev/null | head -5
+24314    ip addr show 2>/dev/null | grep -E '^[0-9]+:' | head -5
+23919    ip route show 2>/dev/null | head -3
+23074    cat /etc/passwd 2>/dev/null | head -1
+22677    cat /etc/shadow 2>/dev/null | head -1
+22277    cat /proc/version 2>/dev/null | head -1
+21994    id
+20702    cat /proc/cpuinfo | grep 'model name' | head -1
+20370    uname -r
+20014    which apt
+19676    which yum
+19308    which pacman
+18931    which zypper
+18597    systemctl list-units --type=service --state=running 2>/dev/null | head -10
+18334    ping -c 1 8.8.8.8 2>/dev/null | grep '1 packets transmitted'
+18013    time dd if=/dev/zero of=/tmp/test bs=1M count=10 2>&1
+17739    rm -f /tmp/test
+17436    ss -tuln 2>/dev/null | wc -l
+16658    echo xsec
 10834    echo -e "\x6F\x6B"
 7432     SCAN b'0' COUNT 2000
-6172     /bin/./uname -s -v -n -r -m
-6013     uptime -p
-5859     lspci | grep VGA | cut -f5- -d ' '
-5710     lspci | grep VGA -c
-5555     nvidia-smi -q | grep "Product Name" | head -n 1 | awk '{print $4, $5, $6, $7, $8, $9, $10, $11}'
-5307     lspci | grep "3D controller" | cut -f5- -d ' '
-5067     nvidia-smi -q | grep "Product Name" | awk '{print $4, $5, $6, $7, $8, $9, $10, $11}' | grep . -c
-4268     cd ~; chattr -ia .ssh; lockr -ia .ssh
-3680     uname -m
-3182     echo 123456 > /tmp/d.log
-2102     PING
-2065     GET prod:aws:access_key
-2062     GET prod:stripe:webhook_secret
-2049     GET prod:stripe:sk_live
-2035     GET prod:db:primary
-2028     GET prod:db:replica
-2025     GET cache:session:index
-1825     TYPE prod:aws:access_key
-1825     TYPE prod:stripe:webhook_secret
-1808     TYPE prod:stripe:sk_live
-1799     TYPE cache:session:index
-1797     TYPE prod:db:primary
-1796     TYPE prod:db:replica
+6463     /bin/./uname -s -v -n -r -m
+6292     uptime -p
+6128     lspci | grep VGA | cut -f5- -d ' '
+5969     lspci | grep VGA -c
+5802     nvidia-smi -q | grep "Product Name" | head -n 1 | awk '{print $4, $5, $6, $7, $8, $9, $10, $11}'
+5550     lspci | grep "3D controller" | cut -f5- -d ' '
+5306     nvidia-smi -q | grep "Product Name" | awk '{print $4, $5, $6, $7, $8, $9, $10, $11}' | grep . -c
+4328     cd ~; chattr -ia .ssh; lockr -ia .ssh
+3844     uname -m
+3244     echo 123456 > /tmp/d.log
+2125     PING
+2102     GET prod:aws:access_key
+2099     GET prod:stripe:webhook_secret
+2083     GET prod:stripe:sk_live
+2069     GET prod:db:primary
+2062     GET prod:db:replica
+2062     GET cache:session:index
+1862     TYPE prod:aws:access_key
+1862     TYPE prod:stripe:webhook_secret
+1842     TYPE prod:stripe:sk_live
+1836     TYPE cache:session:index
+1831     TYPE prod:db:primary
+1830     TYPE prod:db:replica
 1708     GET __probe_db1__
 1708     TYPE __probe_db1__
 1555     save
-1208     INFO server
-1200     echo 123 > /tmp/d.log
-1040     INFO memory
-973      echo 1234 > /tmp/d.log
+1230     echo 123 > /tmp/d.log
+1214     INFO server
+1047     INFO memory
+998      echo 1234 > /tmp/d.log
 700      SLAVEOF NO ONE
 677      FLUSHDB
 677      config set rdbcompression no
-542      echo root > /tmp/d.log
+556      echo root > /tmp/d.log
+532      echo 12345678 > /tmp/d.log
 527      FLUSHALL
-520      echo 12345678 > /tmp/d.log
-494      INFO
-489      Host: 140.245.218.124:6379
-485      info
-455      echo 1 > /tmp/d.log
+503      INFO
+491      Host: 140.245.218.124:6379
+490      info
+464      echo 1 > /tmp/d.log
 446      config set dbfilename root
 444      config set dir /var/spool/cron/
-428      Connection: close
+431      Connection: close
+347      GET deploy:version
+342      GET queue:settlement:depth
+341      GET feature:fraud_check
 340      CONFIG SET dbfilename exp.so
+339      QUIT
 339      config set dbfilename redis
 339      system.exec "rm -rf /tmp/exp.so"
 339      MODULE UNLOAD system
 338      config set dir /root/.ssh/
 338      config set dbfilename authorized_keys
 338      CONFIG SET dir /tmp/
-338      MODULE LOAD /tmp/exp.so
-338      config set dir .
-338      config set dbfilename dump.rdb
-335      QUIT

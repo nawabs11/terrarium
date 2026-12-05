@@ -6,22 +6,22 @@ Updated daily from the deception grid.
 
 | Metric | Count |
 |---|---|
-| Unique attacker IPs | 20501 |
-| SSH brute-forcers | 9046 |
-| HTTP probers | 10179 |
-| Jenkins probers | 3403 |
+| Unique attacker IPs | 20743 |
+| SSH brute-forcers | 9123 |
+| HTTP probers | 10343 |
+| Jenkins probers | 3453 |
 
 ## Top origin countries (by events)
 
 | Country | Events |
 |---|---|
-| NL | 4119034 |
-| US | 3588658 |
-| IN | 1343133 |
-| FR | 1040323 |
-| UA | 460440 |
-| AD | 421714 |
-| PL | 310914 |
-| GE | 303066 |
+| NL | 4155569 |
+| US | 3613258 |
+| IN | 1343148 |
+| FR | 1042798 |
+| UA | 460460 |
+| AD | 441745 |
+| PL | 311124 |
+| GE | 303067 |
 
-_Last updated: 2026-12-04 UTC_
+_Last updated: 2026-12-05 UTC_

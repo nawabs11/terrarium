@@ -15,12 +15,12 @@ Inspired by [ipsum](https://github.com/stamparm/ipsum).
 
 ## Live stats
 
-_Last updated: 2026-12-05 UTC · 20743 unique attacker IPs_
+_Last updated: 2026-12-06 UTC · 20952 unique attacker IPs_
 
 | # | Events | IP | Reverse DNS |
 |---|---|---|---|
 | 1 | 942919 | `103.216.94.86` | - |
-| 2 | 471586 | `138.68.61.2` | - |
+| 2 | 479991 | `138.68.61.2` | - |
 | 3 | 226699 | `103.181.20.242` | - |
 | 4 | 169003 | `109.160.32.115` | - |
 | 5 | 165703 | `109.160.32.180` | - |

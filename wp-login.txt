@@ -1,8 +1,8 @@
 # terrarium — wp-login.txt
 # IPs that hit wp-login.php / WordPress paths.
-# updated: 2026-12-10 (daily)
+# updated: 2026-12-11 (daily)
 # source: https://github.com/nawabs11/terrarium
-# entries: 199
+# entries: 200
 102.220.163.214
 103.115.49.124
 103.118.17.13
@@ -198,6 +198,7 @@
 91.150.208.161
 91.233.169.23
 92.205.162.243
+92.5.105.124
 93.123.109.214
 94.154.46.244
 95.155.151.112
